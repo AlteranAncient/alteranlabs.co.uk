@@ -8,7 +8,7 @@ CapyCity helps convention teams keep rooms safe and comfortable. Stewards count 
 ## What it does
 
 - **Counts people** in and out of rooms from iPhone and Android, even when the signal drops. Counts are sent when the phone is back online.
-- **Checks badges** by NFC at a door, or for spot checks away from one, against the convention's registration system.
+- **Checks badges** in special builds made for specific events, by NFC at a door or for spot checks, against that event's registration system. The standard app is touch-to-count only.
 - **Shows live numbers** to the organisers on a wallboard and in reports afterwards.
 - **Works for teams** with roles for system administrators, welfare heads, shift leads, welfare crew and events crew.
 

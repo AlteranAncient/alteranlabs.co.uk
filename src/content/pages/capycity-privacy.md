@@ -5,7 +5,7 @@ description: "What the CapyCity apps and server keep, who can see it, and how lo
 
 _Last updated 18 December 2026._
 
-CapyCity counts how many people are in a room. It records nothing about the people being counted, except where a door scans badges.
+CapyCity counts how many people are in a room. The standard app is a touch-to-count clicker: a steward taps for each person who goes in or out. It records nothing about the people being counted.
 
 ## Who is responsible
 
@@ -25,18 +25,22 @@ The server keeps:
 
 Your phone keeps the address of the convention's server and a sign-in token that lets it count. You can remove them by signing out or deleting the app.
 
-## If your badge is scanned
+## Badge scanning
 
-At some doors your badge is scanned. CapyCity asks the convention's registration system whether it is good, which records that it was asked, and shows the person on the door your badge name, badge number and badge type.
+**The standard CapyCity app does not scan badges.** It does not use NFC and cannot read a badge or card.
 
-It keeps the badge type, the door, the time, and a scrambled form of your card or badge number that cannot be read back, so that one badge is not counted in twice. Security staff may also check your badge away from a door, which is recorded in the same way.
+Badge scanning exists only in special builds of the app made for specific events. It needs a custom connection to that event's own registration system, so it is switched on only where the organisers have arranged this with Alteran Labs and have told their attendees. If you were not told that badges are scanned at an event, they are not.
 
-It does not keep your name or the number itself, unless your badge has been revoked or the organisers have hotlisted it. Then they are kept, encrypted, and shown to the convention's staff, as is the hotlist itself. These records are deleted 30 days after the end of the convention.
+Where it is used, at a door or in a spot check by security staff, CapyCity asks the event's registration system whether the badge is good. That records that it was asked, and shows the person on the door your badge name, badge number and badge type.
+
+It keeps the badge type, the door, the time, and a scrambled form of your card or badge number that cannot be read back, so that one badge is not counted in twice. It does not keep your name or the number itself, unless your badge has been revoked or the organisers have hotlisted it. Then they are kept, encrypted, and shown to the event's staff, as is the hotlist itself. These records are deleted 30 days after the end of the convention.
+
+Future versions may let organisers load a prepared list of badge identifiers with simple validity rules, instead of connecting to a registration system. The same limits would apply, and this policy would be updated first.
 
 ## Camera, NFC and location
 
-- **NFC** is used only to read badges, at a door or in a spot check.
 - **The camera** is used only to scan a joining QR code.
+- **NFC** is used only in the special badge-scanning builds above, only to read badges. The standard app does not use it.
 - The apps do not collect your location, contacts, photos or advertising identifier.
 
 ## Who sees it
