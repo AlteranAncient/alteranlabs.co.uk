@@ -72,7 +72,13 @@ Staff accounts hold your name, email address and sign-in details (passkeys, or t
 
 ## Security
 
-Everything sent between the apps and the server uses TLS 1.3 with post-quantum key exchange, and sensitive details on the server are encrypted.
+CapyCity is not designed to hold sensitive information, such as health or financial details or identity documents. It holds little personal information, as described above. It is still protected as though it did.
+
+**In transit.** Everything sent between the apps, the website and the server is encrypted, and nothing is served over plain http. The server accepts only TLS 1.3 with post-quantum key exchange by default, so phones and browsers that cannot do that are turned away.
+
+A convention's system administrator may relax this where they need to. They can let older phones in using a classical (not post-quantum) key exchange, which still uses TLS 1.3. If the event's registration system cannot do TLS 1.3 with post-quantum key exchange, they can allow the server's connection to it to fall back to TLS 1.2. The server records which kinds of older connection were used, without recording who made them.
+
+**At rest.** Sensitive details held by the server, such as sign-in provider secrets and the details of revoked or hotlisted badges, are encrypted by the server before they are stored. Backups are always encrypted. Beyond that, how the rest of the stored data is protected, such as disk encryption, depends on where the organisers host the server.
 
 ## Changes
 
