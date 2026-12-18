@@ -17,13 +17,28 @@ For questions about a convention's information, ask its organisers. For question
 
 ## If you count with the app
 
-The server keeps:
+For each phone that joins, the server keeps:
 
-- the name or callsign you enter
-- whether your phone is an iPhone or Android, the app version, battery level, how many counts are waiting to be sent, and when it was last in contact
-- which doors you covered, and when you made each count or headcount
+- **The name or callsign you type in.** This is the only thing you tell it about yourself.
+- **Whether the phone is an iPhone or an Android phone.** Nothing more specific: not the operating system version, the model or the make.
+- **The app version.**
+- **The battery level**, as a percentage, so the organisers can see a phone that is about to go flat.
+- **How many counts are waiting to be sent**, **when the phone last got in touch**, and **how far its clock is from the server's**, which is used to put counts in the right order.
+- **Which doors you covered**, and when you made each count or headcount.
+- **A scrambled form of the phone's sign-in token.** The token itself stays on your phone.
 
-Your phone keeps the address of the convention's server and a sign-in token that lets it count. You can remove them by signing out or deleting the app.
+It does not collect your phone number, serial number or other hardware identifier, advertising identifier, the phone's name, contacts, photos or location.
+
+Your phone keeps the address of the convention's server and the sign-in token that lets it count. You can remove them by signing out or deleting the app.
+
+### Can it identify me?
+
+Those details do not identify anyone on their own. Two things can:
+
+- **The name you type.** If you use your real name, the organisers can see who was covering which door. Use a callsign if you would rather they did not.
+- **A staff account.** If you join by signing in with an account, the phone is linked to that account.
+
+The server also sees the network address your phone connects from, as any website does. It is not stored with your phone's record. It is used only to limit repeated sign-in attempts on the staff website, and those are deleted after a day. The organisers' hosting provider may keep ordinary connection logs.
 
 ## Badge scanning
 
