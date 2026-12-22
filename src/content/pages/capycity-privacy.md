@@ -3,9 +3,9 @@ title: "CapyCity privacy policy"
 description: "What the CapyCity apps and server keep, who can see it, and how long it is kept."
 ---
 
-_Last updated 18 December 2026._
+_Last updated 22 December 2026._
 
-CapyCity counts how many people are in a room. The standard app is a touch-to-count clicker: a steward taps for each person who goes in or out. It records nothing about the people being counted.
+CapyCity counts how many people are in a room. A steward taps for each person who goes in or out, which records nothing about the people being counted. Organisers can also turn on badge scanning, described below.
 
 ## Who is responsible
 
@@ -42,20 +42,21 @@ The server also sees the network address your phone connects from, as any websit
 
 ## Badge scanning
 
-**The standard CapyCity app does not scan badges.** It does not use NFC and cannot read a badge or card.
+Badge scanning is off unless a convention's organisers set it up on their server, and they should tell attendees when they do. If you were not told that badges are scanned at an event, they are not.
 
-Badge scanning exists only in special builds of the app made for specific events. It needs a custom connection to that event's own registration system, so it is switched on only where the organisers have arranged this with Alteran Labs and have told their attendees. If you were not told that badges are scanned at an event, they are not.
+The organisers set it up in one of two ways:
 
-Where it is used, at a door or in a spot check by security staff, CapyCity asks the event's registration system whether the badge is good. That records that it was asked, and shows the person on the door your badge name, badge number and badge type.
+- **Their own badge list.** They import a file of badges into their server: each badge's number and, if they include them, its card ID, the name on it, its type, whether it is valid and which days it is for. This covers everyone on the list, whether or not their badge is ever scanned. The server keeps scrambled forms of the number and card ID, and encrypts the rest.
+- **Their registration system.** The server asks it about each badge as it is scanned, which records that it was asked.
 
-It keeps the badge type, the door, the time, and a scrambled form of your card or badge number that cannot be read back, so that one badge is not counted in twice. It does not keep your name or the number itself, unless your badge has been revoked or the organisers have hotlisted it. Then they are kept, encrypted, and shown to the event's staff, as is the hotlist itself. These records are deleted 30 days after the end of the convention.
+When a badge is scanned, at a door or in a spot check by security staff, the person on the door is shown the badge name, badge number and badge type.
 
-Future versions may let organisers load a prepared list of badge identifiers with simple validity rules, instead of connecting to a registration system. The same limits would apply, and this policy would be updated first.
+For each scan the server keeps the badge type, the door, the time, and a scrambled form of the card or badge number that cannot be read back, so that one badge is not counted in twice. It does not keep the name or the number with a scan, unless the badge has been revoked or the organisers have hotlisted it. Then they are kept, encrypted, and shown to the event's staff, as is the hotlist itself. Scans, the hotlist and any badge list are deleted 30 days after the end of the convention.
 
 ## Camera, NFC and location
 
 - **The camera** is used only to scan a joining QR code.
-- **NFC** is used only in the special badge-scanning builds above, only to read badges. The standard app does not use it.
+- **NFC** is used only to read badges, where the organisers have set up badge scanning.
 - The apps do not collect your location, contacts, photos or advertising identifier.
 
 ## Who sees it
@@ -78,7 +79,7 @@ CapyCity is not designed to hold sensitive information, such as health or financ
 
 A convention's system administrator may relax this where they need to. They can let older phones in using a classical (not post-quantum) key exchange, which still uses TLS 1.3. If the event's registration system cannot do TLS 1.3 with post-quantum key exchange, they can allow the server's connection to it to fall back to TLS 1.2. The server records which kinds of older connection were used, without recording who made them.
 
-**At rest.** Sensitive details held by the server, such as sign-in provider secrets and the details of revoked or hotlisted badges, are encrypted by the server before they are stored. Backups are always encrypted. Beyond that, how the rest of the stored data is protected, such as disk encryption, depends on where the organisers host the server.
+**At rest.** Sensitive details held by the server, such as sign-in provider secrets and badge lists and the details of revoked or hotlisted badges, are encrypted by the server before they are stored. Backups are always encrypted. Beyond that, how the rest of the stored data is protected, such as disk encryption, depends on where the organisers host the server.
 
 ## Changes
 
